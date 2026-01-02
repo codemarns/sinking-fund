@@ -6,7 +6,7 @@ export const sidebarStyles = {
     base: "h-20 w-full p-6 flex items-center",
     logo: {
       base: "flex items-baseline gap-0.5 text-3xl leading-none font-bold bg-zinc-500 bg-clip-text text-transparent",
-      dot: "inline-block h-2 w-2 bg-zinc-800 rounded-full",
+      dot: "inline-block h-1.5 w-1.5 bg-zinc-800 rounded-full",
     },
   },
   nav: {

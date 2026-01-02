@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { Menu } from "lucide-react";
-import { headerStyles } from "@/styles/headerStyles";
+import { headerStyles } from "../styles/headerStyles";
 
 export const Header = () => {
   const { root, menuBtn, profile } = headerStyles;

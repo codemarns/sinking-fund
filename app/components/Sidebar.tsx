@@ -3,10 +3,10 @@
 import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { cn } from "@/lib/cn";
-import { inter } from "@/fonts";
-import { SIDEBAR_NAV } from "@/config/sidebar";
-import { sidebarStyles } from "@/styles/sidebarStyles";
+import { cn } from "../lib/cn";
+import { inter } from "../fonts";
+import { SIDEBAR_NAV } from "../config/sidebar";
+import { sidebarStyles } from "../styles/sidebarStyles";
 
 export const Sidebar = () => {
   const pathname = usePathname();
