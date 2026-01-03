@@ -1,8 +1,9 @@
 import React from "react";
 import { prisma } from "../../lib/prisma";
 import { addMember } from "../../actions/add-member";
+import { MembersList } from "./_components/MembersList";
 
-export interface MembersProps {
+export interface MemberProps {
   id: string;
   name: string;
   email: string;
@@ -11,22 +12,13 @@ export interface MembersProps {
 }
 
 export default async function Members() {
-  const members = (await prisma.member.findMany()) as MembersProps[];
+  const members = (await prisma.member.findMany()) as MemberProps[];
 
   return (
     <div className="space-y-8">
       <h2 className="text-2xl leading-none font-bold">Members</h2>
 
-      <div>
-        {members.map((member, index) => (
-          <div key={index}>
-            <span>{member.id}</span>
-            <span>{member.name}</span>
-            <span>{member.email}</span>
-            <span>{member.phone}</span>
-          </div>
-        ))}
-      </div>
+      <MembersList members={members} />
 
       <form action={addMember} className="flex flex-col gap-4 max-w-sm">
         <input
